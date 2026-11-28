@@ -74,7 +74,7 @@ function draw(){
  roundRect(520,315,130,48,8,'#3c5266','#5c758c');ctx.fillText('VEÍCULOS',545,345);
  walls.slice(4).forEach(w=>roundRect(w.x,w.y,w.w,w.h,4,'#53677b'));
  // task markers
- tasks.forEach((t,i)=>{if(done.has(i)){ctx.fillStyle='#65dfa3';ctx.beginPath();ctx.arc(t.x,t.y,15,0,Math.PI*2);ctx.fill();ctx.fillStyle='#0d2b22';ctx.font='bold 18px system-ui';ctx.fillText('✓',t.x-6,t.y+6)}else{ctx.fillStyle='#f7c75d';ctx.beginPath();ctx.arc(t.x,t.y,17,0,Math.PI*2);ctx.fill();ctx.strokeStyle='#fff1b2';ctx.lineWidth=3;ctx.stroke();ctx.fillStyle='#4a3210';ctx.font='bold 16px system-ui';ctx.fillText('!',t.x-4,t.y+6);}});}});
+ tasks.forEach((t,i)=>{if(done.has(i)){ctx.fillStyle='#65dfa3';ctx.beginPath();ctx.arc(t.x,t.y,15,0,Math.PI*2);ctx.fill();ctx.fillStyle='#0d2b22';ctx.font='bold 18px system-ui';ctx.fillText('✓',t.x-6,t.y+6)}else{ctx.fillStyle='#f7c75d';ctx.beginPath();ctx.arc(t.x,t.y,17,0,Math.PI*2);ctx.fill();ctx.strokeStyle='#fff1b2';ctx.lineWidth=3;ctx.stroke();ctx.fillStyle='#4a3210';ctx.font='bold 16px system-ui';ctx.fillText('!',t.x-4,t.y+6);}});
  // coworkers
  npc.forEach(n=>{ctx.fillStyle=n.color;ctx.beginPath();ctx.arc(n.x,n.y,12,0,Math.PI*2);ctx.fill();ctx.fillStyle='#fff';ctx.beginPath();ctx.arc(n.x-4,n.y-3,2,0,Math.PI*2);ctx.arc(n.x+4,n.y-3,2,0,Math.PI*2);ctx.fill();ctx.font='10px system-ui';ctx.fillStyle='#dce8f5';ctx.fillText(n.name,n.x-18,n.y+24)});
  // player
